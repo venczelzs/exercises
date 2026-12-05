@@ -1,2 +1,5 @@
-geometric-algorithms/rectangle-pointcloud/Qt6/build/
-geometric-algorithms/rectangle-pointcloud/Qt6/.qtcreator
+**/build/
+**/.qtcreator
+**/.idea/
+**/target/
+
