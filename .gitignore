@@ -10,3 +10,4 @@ geometric-algorithms/rectangle-pointcloud/Qt6/.qtcreator
 geometric-algorithms/rectangle-pointcloud/Rust/.idea/
 geometric-algorithms/rectangle-pointcloud/Rust/target/
 >>>>>>> 5cc2b73 (Add Rust implementation of)
+*.class
